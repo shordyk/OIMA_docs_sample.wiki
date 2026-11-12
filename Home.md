@@ -1,10 +1,16 @@
 
 # Welcome to the OIMA_docs_sample wiki! 
-This is the home page for our example project
+This is the home page for our example project. The wiki is a great place for ongoing project documentation, including high-level meeting notes and project planning. The main repo, seen in the '<> Code' on the header, is the place for storing files like PDF's and documents that require version control - like code. The 'Projects' tab on the header leads to the project kanban board, a project management tool where we can track and assign tasks. 
 
-Minimums for project documentation:
-* Point of contact
-* History of project leadership - who started it, and who is responsible for it now?
-* Project goals
-* Key developments and decisions - brief notes after every major meeting. 
-* Relevant data sources 
+## **The home page should always have **
+* Points of contact, with notes on leadership.
+* Project goals and intended scope. 
+
+## 🎯 Project Goals & Scope
+
+* **Primary Objective:** State the main target of this project concisely
+* **Secondary Objectives:**
+  * 1
+  * 2
+* **Out of Scope:** 
+
