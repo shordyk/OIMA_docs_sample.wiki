@@ -16,7 +16,7 @@ The wiki (you are here!) is a great place for ongoing project documentation, inc
 ## 📞 Points of Contact
 * Samantha Hordyk ( [@shordyk](https://github.com/shordyk) ), Scientific Aid
 * Tyler Wise-Bray ( [@twise-bray](https://github.com/twise-bray) ), Scientific Aid 
-* * Note - within wiki's, tagging GitHub usernames with '@' will not result in a notification or link. However, you can link users to tasks on the project board. 
+  *  Note - within wiki's, tagging GitHub usernames with '@' will not result in a notification or link. However, you can link users to tasks on the project board. 
 
 ## 🔗 Links 
 *[OIMA Sharepoints](https://cawaterboards.sharepoint.com/sites/OIMA/SitePages/Home.aspx)
