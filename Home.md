@@ -19,6 +19,6 @@ The wiki (you are here!) is a great place for ongoing project documentation, inc
   *  Note - within wiki's, tagging GitHub usernames with '@' will not result in a notification or link. However, you can link users to tasks on the project board. 
 
 ## 🔗 Links 
-* [OIMA Sharepoints](https://cawaterboards.sharepoint.com/sites/OIMA/SitePages/Home.aspx)
-* [GitHub Documentation on Wiki's](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
+*  [OIMA Sharepoints](https://cawaterboards.sharepoint.com/sites/OIMA/SitePages/Home.aspx)
+*  [GitHub Documentation on Wiki's](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 
