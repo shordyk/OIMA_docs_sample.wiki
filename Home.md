@@ -14,8 +14,8 @@ This is the home page for our example project. Future project wiki's should _alw
 The wiki (you are here!) is a great place for ongoing project documentation, including high-level meeting notes and project planning. Check out the sidebar for a list of all pages in the wiki. The main repository, seen in the '<> Code' on the header, is the place for storing files like PDF's and documents that require version control - like code. The 'Projects' tab on the header leads to the project kanban board, a project management tool where we can track and assign tasks. 
 
 ## 📞 Points of Contact
-* Samantha Hordyk ('@shordyk'), Scientific Aid
-* Tyler Wise-Bray ('@twise-bray'), Scientific Aid 
+* Samantha Hordyk ( @shordyk ), Scientific Aid
+* Tyler Wise-Bray ( @twise-bray ), Scientific Aid 
 
 ## 🔗 Links 
 *[OIMA Sharepoints](https://cawaterboards.sharepoint.com/sites/OIMA/SitePages/Home.aspx)
