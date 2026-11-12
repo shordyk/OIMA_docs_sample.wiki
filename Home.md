@@ -6,8 +6,8 @@ This is the home page for our example project. Future project wiki's should _alw
 
 * **Primary Objective:** _State the main target of this project concisely_
 * **Secondary Objectives:**
-  * 1 Help OIMA members make the most out of GitHub, or reflect on other project management and documentation tools. 
-  * 2 Improve productivity. 
+  * 1. Help OIMA members make the most out of GitHub, or reflect on other project management and documentation tools. 
+  * 2. Improve productivity!
 * **Out of Scope:** Help OIMA members learn to code - not necessary to use GitHub!
 
 ## 📌 How to Use This Repository
