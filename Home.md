@@ -1,5 +1,4 @@
-
-# Welcome to the OIMA_docs_sample wiki! 
+## Welcome to the OIMA_docs_sample wiki! 
 This is the home page for our example project. Future project wiki's should _always_ have points of contact, project goals and intended scope, and any key links for someone to get started. 
 
 ## 🎯 Project Goals & Scope
