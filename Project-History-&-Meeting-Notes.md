@@ -1,4 +1,4 @@
-# Project Timeline, Key Decisions, and Meeting Log
+
 
 ## Timeline
 * Phase 1: Discovery and planning *(mm-yyyy)*
